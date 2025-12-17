@@ -4,6 +4,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using System.Windows.Forms;
 using View;
 
 namespace Controller
@@ -13,9 +14,9 @@ namespace Controller
         static void Main(string[] args)
         {
             IModel model = new ModelStudent();
-            IStudentView studentView = new Form1();
+            Form1 studentView = new Form1();
             ControllerStudent controllerStudent = new ControllerStudent(model, studentView);
-
+            Application.Run(studentView);
         }
     }
 }

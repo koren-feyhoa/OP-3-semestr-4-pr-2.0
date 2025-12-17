@@ -17,9 +17,10 @@ namespace View
         {
             InitializeComponent();
             listView1.FullRowSelect = true;
-            listView1.Columns.Add("Имя");
-            listView1.Columns.Add("Группа");
-            listView1.Columns.Add("Специальность");
+            listView1.Columns.Add("Имя",150);
+            listView1.Columns.Add("Группа",150);
+            listView1.Columns.Add("Специальность",150);
+            
         }
 
         public string NameInput => textBox1.Text;

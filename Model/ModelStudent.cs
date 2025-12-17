@@ -9,7 +9,7 @@ namespace Model
     public class ModelStudent:IModel
     {
         public List<Student> _students = new List<Student>();
-        public List<Student> students => _students=students;
+        public List<Student> students { get { return _students; } }
 
         public event Action Changed;
 
